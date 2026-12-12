@@ -1,0 +1,30 @@
+﻿.env
+.env.*
+!.env.example
+
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+data/
+vector_store/
+outputs/
+
+.streamlit/secrets.toml
+
+*.bak
+*.zip
+
+backup_source_filter/
+New folder/
+
+.vscode/
+.pytest_cache/
+.mypy_cache/
+
+# Backup source files
+*_backup.py
+*backup*.py
+
+test_gemini.py

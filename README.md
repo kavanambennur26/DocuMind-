@@ -1,4 +1,14 @@
 # DocuMind - AI-Powered Document Intelligence
+## Live Demo
+
+Try DocuMind here:
+
+**[Launch DocuMind](https://thr92qjucpxwqp3kukcys3.streamlit.app/)**
+> Note: The deployed application starts with an empty document collection.
+> Upload your own PDF or DOCX files to begin using DocuMind.
+
+Upload your PDF or DOCX documents and ask questions
+to receive AI-generated answers with source citations.
 
 DocuMind is an AI-powered document intelligence platform that allows users to upload PDF and DOCX documents, ask questions in natural language, and receive context-aware answers grounded in their document collection.
 
@@ -130,6 +140,19 @@ streamlit run app.py
 ```
 
 Open the local URL displayed in your terminal.
+## Deployment
+
+DocuMind is deployed using Streamlit Community Cloud.
+
+- Platform: Streamlit Community Cloud
+- Repository: GitHub
+- Branch: main
+- Entry point: app.py
+- LLM provider: Google Gemini
+- API credentials: Configured using Streamlit Secrets
+
+Live application:
+https://thr92qjucpxwqp3kukcys3.streamlit.app/
 
 ## How It Works
 
